@@ -1,0 +1,76 @@
+@import "../variables";
+
+.container {
+  display: flex;
+  flex-flow: column wrap;
+  width: 100%;
+  padding: 0;
+  justify-content: space-between;
+
+  p {
+    padding: 0;
+    margin: 0;
+  }
+
+  .no-margin {
+    margin: 0;
+  }
+
+  .no-padding {
+    padding: 0;
+  }
+
+  div {
+    padding: 10px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: flex-start;
+  }
+
+  ul {
+    font-size: 18px;
+
+    li {
+      line-height: 2;
+      color: @grey-color;
+      text-wrap: wrap;
+    }
+  }
+
+  a {
+    color: @grey-color;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  a:hover {
+    color: @orange-color;
+  }
+
+  .beach-regulations, .resort-regulations {
+    align-items: start;
+  }
+
+  .logos {
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 20px;
+
+    div {
+
+      img {
+        width: 250px;
+        height: 100px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 559px) {
+  .logos {
+    align-content: center;
+  }
+  div {
+    margin: 0 auto;
+  }
+}

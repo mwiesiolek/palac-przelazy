@@ -8,6 +8,7 @@ import {TurnusyRehabilitacyjneComponent} from "./turnusy-rehabilitacyjne/turnusy
 import {ZabiegiRehabilitacyjneComponent} from "./zabiegi-rehabilitacyjne/zabiegi-rehabilitacyjne.component";
 import {HomeComponent} from "./home/home.component";
 import {BipComponent} from './bip/bip.component';
+import {FunduszeUnijneComponent} from './fundusze-unijne/fundusze-unijne.component';
 
 
 export const routes: Routes = [
@@ -42,6 +43,10 @@ export const routes: Routes = [
   {
     path: 'bip',
     component: BipComponent
+  },
+  {
+    path: 'fundusze-unijne',
+    component: FunduszeUnijneComponent
   }
 ];
 
