@@ -57,6 +57,8 @@ jobs:
         run: cp -r dist/palac-przelazy/browser _sites/o-nas
       - name: Create bip subfolder
         run: cp -r dist/palac-przelazy/browser _sites/bip
+      - name: Create fundusze-unijne subfolder
+        run: cp -r dist/palac-przelazy/browser _sites/fundusze-unijne
       - name: Create kontakt subfolder
         run: cp -r dist/palac-przelazy/browser _sites/kontakt
       - name: Upload artifact
